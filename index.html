@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#7049ed">
+  <meta name="description" content="Study Buddy — a simple, free study helper for summaries and quizzes.">
+  <title>Study Buddy — Your Study Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <a class="brand" href="./" aria-label="Study Buddy home">
+        <span class="logo" aria-hidden="true">📚</span>
+        <span><strong>Study Buddy</strong><small>Your personal study helper</small></span>
+      </a>
+      <button id="themeToggle" class="icon-button" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
+    </header>
+
+    <section class="card input-card" aria-labelledby="notesHeading">
+      <h1 id="notesHeading">📝 Paste your study notes</h1>
+      <p class="muted">Add notes from your textbook or class. Study Buddy processes them in your browser.</p>
+      <label class="sr-only" for="notes">Your study notes</label>
+      <textarea id="notes" placeholder="Paste your Science, Maths, SST, English or Hindi notes here..." spellcheck="true"></textarea>
+      <div class="meta"><span id="charCount">0 characters</span><span>At least 30 characters</span></div>
+      <div class="small-actions">
+        <button id="sampleBtn" class="button subtle" type="button">Try sample notes</button>
+        <button id="clearBtn" class="button subtle" type="button">Clear</button>
+      </div>
+      <div class="main-actions">
+        <button id="summarizeBtn" class="button primary" type="button">✨ Summarize</button>
+        <button id="quizBtn" class="button primary" type="button">🧠 Quiz me</button>
+      </div>
+      <p class="privacy-note">🔒 Your notes stay in this browser tab. Nothing is uploaded to a server.</p>
+    </section>
+
+    <nav class="tabs" aria-label="Study tools">
+      <button id="summaryTab" class="tab active" type="button">📖 Summary</button>
+      <button id="quizTab" class="tab" type="button">🧠 Quiz</button>
+    </nav>
+
+    <section id="output" class="card output" aria-live="polite">
+      <div class="empty">
+        <div class="empty-icon">🎯</div>
+        <h2>Ready to study?</h2>
+        <p class="muted">Paste your notes and choose Summary or Quiz me.</p>
+      </div>
+    </section>
+
+    <footer>Study Buddy · Free browser-based study helper</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
